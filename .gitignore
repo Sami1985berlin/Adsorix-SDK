@@ -1,0 +1,18 @@
+# build output and local machine files
+build/
+.gradle/
+local.properties
+*.iml
+.idea/
+.dart_tool/
+.flutter-plugins*
+.packages
+pubspec.lock
+node_modules/
+*.tgz
+.DS_Store
+Pods/
+.build/
+xcuserdata/
+DerivedData/
+*.log

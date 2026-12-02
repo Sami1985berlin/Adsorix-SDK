@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <!-- The tests talk to a stub ad server inside the test process, or to one on the development machine, over plain http. -->
+    <application android:usesCleartextTraffic="true">
+        <activity android:name="com.adsorix.sdk.TestHostActivity" android:exported="false" />
+    </application>
+</manifest>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Read by the External Dependency Manager for Unity (EDM4U) when it is installed; ignored otherwise. -->
+<dependencies>
+  <androidPackages>
+    <androidPackage spec="org.jetbrains.kotlin:kotlin-stdlib:1.9.24" />
+    <androidPackage spec="androidx.annotation:annotation:1.9.1" />
+  </androidPackages>
+</dependencies>

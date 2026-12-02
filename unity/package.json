@@ -1,0 +1,27 @@
+{
+  "name": "com.adsorix.sdk",
+  "version": "0.2.0",
+  "displayName": "Adsorix Rewarded Ads",
+  "description": "Rewarded ads from the Adsorix ad network for Android and iOS games: load an ad, show it full screen, get told when the player earned the reward.",
+  "unity": "2021.3",
+  "documentationUrl": "https://github.com/hostpika/Adsorix-SDK/tree/main/unity",
+  "changelogUrl": "https://github.com/hostpika/Adsorix-SDK/blob/main/unity/CHANGELOG.md",
+  "keywords": [
+    "ads",
+    "rewarded",
+    "adsorix",
+    "monetization"
+  ],
+  "author": {
+    "name": "Adsorix",
+    "url": "https://adsorix.com"
+  },
+  "samples": [
+    {
+      "displayName": "Rewarded ad button",
+      "description": "A MonoBehaviour with a button that loads and shows a rewarded ad.",
+      "path": "Samples~/RewardedSample"
+    }
+  ],
+  "license": "MIT"
+}

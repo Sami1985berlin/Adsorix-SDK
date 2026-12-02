@@ -1,0 +1,14 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+  package="com.adsorix.adsorix_rewarded">
+
+  <uses-permission android:name="android.permission.INTERNET" />
+
+  <application>
+    <!-- The player of the Adsorix SDK (com.adsorix.sdk): one full-screen activity that plays the ad. -->
+    <activity
+      android:name="com.adsorix.sdk.RewardedActivity"
+      android:configChanges="orientation|screenSize|screenLayout|keyboardHidden|smallestScreenSize|uiMode"
+      android:exported="false"
+      android:theme="@android:style/Theme.Black.NoTitleBar.Fullscreen" />
+  </application>
+</manifest>
